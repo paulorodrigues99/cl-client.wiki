@@ -1,7 +1,7 @@
 ### O cógido está versionado no github
 
 ```jsx
-https://github.com/paulorodrigues99/chat-luis
+https://github.com/paulorodrigues99/cl-client
 ```
 
 # Arquitetura
